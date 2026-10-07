@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ainstein-alpha.vercel.app"><strong>Open the App</strong></a>
+  <a href="https://ainstein.world"><strong>Open the App</strong></a>
   ·
   <a href="https://github.com/ainstein-world/ainstein-app">Main Repository</a>
   ·
@@ -48,7 +48,7 @@ returning to.
 
 The current production app is available at:
 
-**[ainstein-alpha.vercel.app](https://ainstein-alpha.vercel.app)**
+**[ainstein.world](https://ainstein.world)**
 
 Deployments are managed from the organization repository
 [`ainstein-app`](https://github.com/ainstein-world/ainstein-app).
